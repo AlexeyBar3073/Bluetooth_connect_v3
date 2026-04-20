@@ -1,0 +1,8 @@
+# Custom partition table for Bluetooth_connect_v3
+# 4MB flash, dual OTA partitions, no SPIFFS
+# Name,   Type, SubType, Offset,  Size,   Flags
+nvs,      data, nvs,     0x9000,  0x6000,
+otadata,  data, ota,     0xf000,  0x2000,
+ota_0,    app,  ota_0,   0x11000, 0x1B0000,
+ota_1,    app,  ota_1,   0x1C1000,0x1B0000,
+
